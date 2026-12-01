@@ -1,4 +1,10 @@
-# mfdb 7.3-99:
+# mfdb 7.4-0-999:
+
+## Documentation
+
+* vignettes/import_hydrography_cmems: Rewritten to download data with CopernicusMarine, as RCMEMS is no longer available #80
+
+# mfdb 7.4-0:
 
 ## Breaking Changes
 
